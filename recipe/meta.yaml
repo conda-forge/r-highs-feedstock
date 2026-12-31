@@ -11,7 +11,7 @@ source:
     - {{ cran_mirror }}/src/contrib/Archive/highs/highs_{{ version }}.tar.gz
   sha256: e7d7f0fb1f339bc8aff098ea663106927d7a5569f9b9ccfa72286ff3594f678f
   patches:
-    - 0001-Rename-DLL-to-rhighs.patch
+    - 0001-Rename-DLL-to-rhighs.patch  # [win]
 
 build:
   number: 0
