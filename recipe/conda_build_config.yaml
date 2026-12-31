@@ -1,8 +1,8 @@
-c_compiler:
-  - r_clang
-c_compiler_version:
-  - 22
-cxx_compiler:
-  - r_clang
-cxx_compiler_version:
-  - 22
+c_compiler:            # [win]
+  - r_clang            # [win]
+c_compiler_version:    # [win]
+  - 22                 # [win]
+cxx_compiler:          # [win]
+  - r_clang            # [win]
+cxx_compiler_version:  # [win]
+  - 22                 # [win]
