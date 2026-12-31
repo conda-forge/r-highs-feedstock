@@ -1,0 +1,8 @@
+c_compiler:
+  - r_clang
+c_compiler_version:
+  - 22
+cxx_compiler:
+  - r_clang
+cxx_compiler_version:
+  - 22
